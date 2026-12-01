@@ -1,0 +1,7 @@
+voila==0.5.8
+ipykernel==6.30.1
+ipywidgets==8.1.8
+plotly==6.3.1
+anywidget==0.9.18
+pandas==2.3.3
+numpy==2.2.6
